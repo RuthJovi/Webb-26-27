@@ -1,0 +1,49 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="showData()">
+    <label for="animal">Add an animal</label>
+    <input type="text" id="animal">
+    <button onclick="addAnimal()">Add</button>
+    <button onclick="deleteData()">Delete all animals</button>
+    <br>
+    
+    <div id="animal-list"></div>
+
+    <script type="text/javascript">
+        let animalList = document.getElementById('animal-list');
+        
+        function showData(){
+            animalList.innerHTML = localStorage.getItem('animal');
+            
+        }
+        
+        function addAnimal(){
+            let oldAnimals = localStorage.getItem('animal');
+            let animal = document.getElementById('animal').value.toLowerCase();
+            
+            if(oldAnimals !== null){
+                localStorage.setItem('animal', (oldAnimals + " <br> " + animal));
+                animalList.innerHTML = localStorage.getItem('animal');
+            }
+            else{
+                localStorage.setItem('animal', animal)
+                animalList.innerHTML = localStorage.getItem('animal');
+            }
+
+            location.reload();
+
+        }
+
+        function deleteData(){
+            localStorage.clear();
+            location.reload();
+        }
+
+
+    </script>
+</body>
+</html

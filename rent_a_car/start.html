@@ -15,7 +15,7 @@
         <h2>RENT A CAR</h2>
     </nav>
 
-    <h1>Welcome admin!</h1>
+    <h1>Welcome, admin!</h1>
     <h2>Manage cars</h2>
     <input type="search" id="search-bar" placeholder="Search by brand..">
     <input type="button" id="search-button" value="Search" onclick="searchCars()">
@@ -29,6 +29,7 @@
             <!-- text input fields for brand, model and license plate, number input field for year and price per day -->
             <label for="brand">Brand:</label>
             <select id="brand" name="brand">
+                <option value=""></option>
                 <option value="Toyota">Toyota</option>
                 <option value="Honda">Honda</option>
                 <option value="Ford">Ford</option>
@@ -37,11 +38,11 @@
             <label for="model">Model:</label>
             <input type="text" id="model" name="model"><br><br>
             <label for="year">Year:</label>
-            <input type="number" id="year" name="year"><br><br>
+            <input type="number" id="year" name="year" max="2026" min="1990"><br><br>
             <label for="license_plate">License Plate:</label>
             <input type="text" id="license_plate" name="license_plate"><br><br>
             <label for="price_per_day">Price per Day:</label>
-            <input type="number" id="price_per_day" name="price_per_day" step="0.01"><br><br>
+            <input type="number" id="price_per_day" name="price_per_day" max="500" min="10"><br><br>
             <button onclick="addCar()">Add Car</button>
         </div>
     

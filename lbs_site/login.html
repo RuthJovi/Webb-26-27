@@ -5,7 +5,7 @@
     <title>Logga in</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body onload="checkLogin()">
     <header>
         <h1>LBS</h1>
         <div class="header-links" >
@@ -16,13 +16,13 @@
 
     <div class="column-container">
         <h1>Logga in</h1><br><br>
-        <form action="">
+        <form name="login_form">
             <label for="username">Användarnamn:</label>
             <input type="text" id="username" name="username"><br><br>
             <label for="password">Lösenord:</label>
             <input type="password" id="password" name="password"><br><br>
     
-            <input class="confirm-btn" type="submit" value="Logga in"> 
+            <input class="confirm-btn" type="button" value="Logga in" onclick="login()"> 
             <input class="reset-btn" type="reset" value="Rensa">
             <br><br><br>
 
@@ -30,5 +30,7 @@
             <a href="index.html">Gå tillbaka</a>
         </form>
 
+        <script src="register.js"></script>
+        <script src="login.js"></script>
 </body>
 </html>

@@ -41,13 +41,13 @@ function addCar() {
         alert("License plate must be 6 characters long");
         return;
     }
-    //stop if year is not between 1960 and 2026, or if price per day is not between 10 and 10000
-    if (parseInt(year) < 1960 || parseInt(year) > 2026) {
-        alert("Year must be between 1960 and 2026");
+    //stop if year is not between 1990 and 2026, or if price per day is not between 10 and 500
+    if (parseInt(year) < 1990 || parseInt(year) > 2026) {
+        alert("Year must be between 1990 and 2026");
         return;
     }
-    if (parseFloat(price_per_day) < 10 || parseFloat(price_per_day) > 10000) {
-        alert("Price per day must be between 10 and 10000");
+    if (parseFloat(price_per_day) < 10 || parseFloat(price_per_day) > 500) {
+        alert("Price per day must be between 10 and 500");
         return;
     }
 

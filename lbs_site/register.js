@@ -65,3 +65,11 @@ function checkEmail(email){
     }
     return true;
 }
+function checkPassword(password){
+    for(let account of accounts){
+        if(account.password == password){
+            return false;
+        }
+    }
+    return true;
+}

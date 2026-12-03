@@ -27,7 +27,7 @@ function register(){
         return;
     }
     if(register_form.confirm_password.value != register_form.password.value ){
-        alert('kolla lösenordet igen hörru')
+        alert('kolla lösenordet igen')
         return;
     }
 
